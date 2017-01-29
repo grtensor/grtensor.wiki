@@ -18,9 +18,9 @@ GRTensorIII is intended to work on all versions of Maple on PC, Mac or Linux. It
 ## Downloading
 ### Non-GIT users:
 The GITLAB Project toolbar contains an icon for downloading a compressed copy of the archive.
-
-
-Click this icon and select the form of download suitable for your computer. Unpack the files in a place of your choosing. 
+1. Click the "Code" tab in the GitHub toolbar above this page
+2. Click the green "Download" button on the right-hand side
+3. Select "Download ZIP"
 
 ### Git Users
 Clone the repository in a directory on your computer. 
