@@ -2,7 +2,7 @@
 
 ## Current Version
 
-Version 1.1, released January 3, 2017
+Version 1.2, released January 29, 2017
 Fixes for:
 *  makeg with expressions
 * correct operation of cancel in Maplet input
