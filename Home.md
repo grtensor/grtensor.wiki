@@ -2,11 +2,11 @@
 
 ## Current Version
 
-Version 1.2, released January 29, 2017
+Version 2.0, released Feb 5, 2017
+Major new feature: hypersurfaces and junctions
+(see https://github.com/grtensor/grtensor/blob/master/doc/grHyper.pdf)
 Fixes for:
-*  makeg with expressions
-* correct operation of cancel in Maplet input
-* qload metric path/missing metric fix
+* qload when grOptionMetricPath undefined
 
 ## About
 GRTensorIII is a package for the Maple computer algebra system to perform component and basis calculations for General Relativity. It defines a large number of standard tensor, basis and NP objects. It also allows new objects to be defined and calculated. It is used to calculate objects of interest in specific spacetimes. It allows the entry of new spacetimes in tensor or basis form interactively. 
