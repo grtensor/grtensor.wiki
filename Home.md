@@ -5,6 +5,7 @@
 Version 2.0, released Feb 5, 2017
 Major new feature: hypersurfaces and junctions
 (see https://github.com/grtensor/grtensor/blob/master/doc/grHyper.pdf)
+
 Fixes for:
 * qload when grOptionMetricPath undefined
 
