@@ -2,8 +2,8 @@
 
 ## Current Version
 
-Version 2.0.2, released Feb 20, 2017
-Major new feature: hypersurfaces and junctions
+Version 2.0.2, released Feb 20, 2017.
+Version 2 introduces new functionality: hypersurfaces and junctions
 (see https://github.com/grtensor/grtensor/blob/master/doc/grHyper.pdf)
 
 Fixes for:
