@@ -2,12 +2,26 @@
 
 ## Current Version
 
-Version 2.0.2, released Feb 20, 2017.
-Version 2 introduces new functionality: hypersurfaces and junctions
-(see https://github.com/grtensor/grtensor/blob/master/doc/grHyper.pdf)
+Version 2.1, released April 2, 2017.
+Version 2.1 introduces new functionality: 
+spacetime()
+- allows definition of a spacetime with a line-element or metric component parameters as part of the command
+- no longer need to use a metric file and allows worksheets to be self-contained
+- see the worksheets/spacetime directory for examples. 
+
+Added some improvements to the grtransform command and created some examples from Carroll (see worksheets/intros)
+
+Added grload() modification to allow grload() with no arguments to open a file browser. 
+
+Critical bug fix: grdef (see Issue #13)
 
 Fixes for:
-* qload when grOptionMetricPath undefined
+* Issue #10 grtransform co-ordinates
+* Issue #9 missing help text for grt_objects
+
+The worksheets directory has been re-organized and a few new examples created:
+intors/kerr_killing_tensor
+junctions/curzon_wormhole
 
 ## About
 GRTensorIII is a package for the Maple computer algebra system to perform component and basis calculations for General Relativity. It defines a large number of standard tensor, basis and NP objects. It also allows new objects to be defined and calculated. It is used to calculate objects of interest in specific spacetimes. It allows the entry of new spacetimes in tensor or basis form interactively. 
