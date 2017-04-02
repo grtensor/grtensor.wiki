@@ -20,8 +20,8 @@ Fixes for:
 * Issue #9 missing help text for grt_objects
 
 The worksheets directory has been re-organized and a few new examples created:
-intors/kerr_killing_tensor
-junctions/curzon_wormhole
+* intros/kerr_killing_tensor
+* junctions/curzon_wormhole
 
 ## About
 GRTensorIII is a package for the Maple computer algebra system to perform component and basis calculations for General Relativity. It defines a large number of standard tensor, basis and NP objects. It also allows new objects to be defined and calculated. It is used to calculate objects of interest in specific spacetimes. It allows the entry of new spacetimes in tensor or basis form interactively. 
