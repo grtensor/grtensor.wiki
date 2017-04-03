@@ -2,7 +2,7 @@
 
 ## Current Version
 
-Version 2.1, released April 2, 2017.
+Version 2.1.1, released April 2, 2017.
 Version 2.1 introduces new functionality: 
 spacetime()
 - allows definition of a spacetime with a line-element or metric component parameters as part of the command
