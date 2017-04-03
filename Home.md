@@ -7,7 +7,7 @@ Version 2.1 introduces new functionality:
 spacetime()
 - allows definition of a spacetime with a line-element or metric component parameters as part of the command
 - no longer need to use a metric file and allows worksheets to be self-contained
-- see the worksheets/spacetime directory for examples. 
+- see the worksheets/intros directory for examples. 
 
 Added some improvements to the grtransform command and created some examples from Carroll (see worksheets/intros)
 
