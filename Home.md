@@ -2,6 +2,11 @@
 
 ## Current Version
 
+Version 2.1.2, released April 9, 2017
+- fix issue with unassigned nsign object in junction calculations
+- add help for spacetime()
+- convert all junction worksheet examples to use spacetime (no junction metrics required)
+
 Version 2.1.1, released April 2, 2017.
 Version 2.1 introduces new functionality: 
 spacetime()
