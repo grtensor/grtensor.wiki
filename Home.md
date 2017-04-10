@@ -1,6 +1,9 @@
 # GRTensorIII
 
 ## Current Version
+Version 2.1.3, April 10, 2017
+- fix [Issue 16](https://github.com/grtensor/grtensor/issues/16)
+- fix [Issue 15](https://github.com/grtensor/grtensor/issues/15)
 
 Version 2.1.2, released April 9, 2017
 - fix issue with unassigned nsign object in junction calculations
