@@ -55,9 +55,9 @@ This can be accomplished in a Maple session with a command like (changing the pa
 ```
 libname := libname,"/User/peter/maple/grtensor/lib";
 ```
-Alternately, this command can be placed in the ```.mapleinit``` file in the home directory on your computer. 
+Alternately, this command can be placed in the Maple init file in the home directory on your computer. See [Maple Init File](https://www.maplesoft.com/support/help/maple/view.aspx?path=worksheet/reference/initialization)
 
-With the library path established, GRTensorIII can be loaded via:
+GRIII can then be loaded via:
 ```
 with(grtensor);
 ```
