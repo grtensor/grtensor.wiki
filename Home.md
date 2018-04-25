@@ -55,6 +55,13 @@ This can be accomplished in a Maple session with a command like (changing the pa
 ```
 libname := libname,"/User/peter/maple/grtensor/lib";
 ```
+
+For Windows users (DOUBLE backslashes!!):
+```
+libname := libname, "D:\\grtensor\\released\\grt3\\lib"
+```
+If the library is not found the cryptic error message will say something like: "with expects it's first argument to be of type...."
+
 Alternately, this command can be placed in the Maple init file in the home directory on your computer. See [Maple Init File](https://www.maplesoft.com/support/help/maple/view.aspx?path=worksheet/reference/initialization)
 
 GRIII can then be loaded via:
