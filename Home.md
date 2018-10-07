@@ -1,5 +1,8 @@
 # GRTensorIII
-April 26, 2018: GRIII is not compatible with Maple 2018. This is being investigated. See https://github.com/grtensor/grtensor/issues/30
+Oct 1, 2018: GRIII is now compatible with Maple 2018. Fix in version 2.2
+- fix [Issue 30](https://github.com/grtensor/grtensor/issues/30)
+- fix [Issue 31](https://github.com/grtensor/grtensor/issues/31)
+- fix [Issue 29](https://github.com/grtensor/grtensor/issues/29)
 
 ## Current Version
 Version 2.1.3, April 10, 2017
