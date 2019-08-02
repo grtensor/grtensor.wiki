@@ -3,8 +3,8 @@
 See [Download and Setup](https://github.com/grtensor/grtensor/wiki/Download-and-Setup) for more information on installing this package.
 ***
 
-* [Release Notes](https://github.com/akwilson19/WKT2000_aw/wiki/Release-Notes)
-* [Getting Started](https://github.com/akwilson19/WKT2000_aw/wiki/Getting-Started)
+* [Release Notes](https://github.com/grtensor/grtensor/wiki/Release-Notes)
+* [Getting Started](https://github.com/grtensor/grtensor/wiki/Getting-Started)
 * Support Questions -- You can contact support at grtensor3@gmail.com.
 
 ***
