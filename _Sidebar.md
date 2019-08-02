@@ -15,5 +15,5 @@
 * [Worksheets](https://github.com/grtensor/grtensor/wiki/Worksheets)
 
 **Help**
-* [Quick Reference Guide](https://github.com/akwilson19/WKT2000_aw/wiki/Quick-Reference-Guide)
-* [Troubleshooting and FAQs](https://github.com/akwilson19/WKT2000_aw/wiki/Troubleshooting---FAQs)
+* [Quick Reference Guide](https://github.com/grtensor/grtensor/wiki/Quick-Reference-Guide)
+* [Troubleshooting and FAQs](https://github.com/grtensor/grtensor/wiki/Troubleshooting---FAQs)
