@@ -2,9 +2,9 @@
 
 ### Oct 1, 2018: GRIII is now compatible with Maple 2018. Fix in version 2.2
 
-* fix Issue 30
-* fix Issue 31
-* fix Issue 29  
+* fix Issue 30 (Maple 2018 not supported)
+* fix Issue 31 (Cannot define or calculate tensors)
+* fix Issue 29 (grmap canot map int to integrate components)
 
 ### Previous Version
 
