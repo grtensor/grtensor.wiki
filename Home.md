@@ -1,6 +1,6 @@
 # GRTensorIII
 
-See [Download and Setup](https://github.com/akwilson19/WKT2000_aw/wiki/Download-and-Setup) for more information on installing this package.
+See [Download and Setup](https://github.com/grtensor/grtensor/wiki/Download-and-Setup) for more information on installing this package.
 ***
 
 * [Release Notes](https://github.com/akwilson19/WKT2000_aw/wiki/Release-Notes)
