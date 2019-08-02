@@ -12,7 +12,7 @@ Clone the repository in a directory on your computer
 
 # 2. Setup
 
-GRTensorIII is downloaded as a package in the `lib/` directory of the Maple project. This lib directory needs to be included in your Maple library path.  This can be done one of two ways:
+GRTensorIII is downloaded as a package in the `lib/` directory of this github project. This lib directory needs to be included in your Maple library path.  This can be done one of two ways:
 
 ### 1. In a Maple session change the path to the directory on your system:  
 (each worksheet is considered a separate session, so if this method is used the path must be set for each new worksheet)
