@@ -4,9 +4,8 @@ Regardless of the algorithm or formalism used, it is often the case that only ce
 
 In designing the package, emphasis has been placed on the interface, allowing simple user input, as well as presenting readable output. Metrics and basis vectors are easily defined and can be saved for later use. Calculations are specified in an intuitive manner using a minimal number of commands.
 
-This wiki page introduces a number of characteristics and features of the GRTensorIII computer algebra package, emphasizing its input and output facilities, the ability to define new tensor objects, and the ability to use and switch between a number of different formalisms (classical tensor methods, general bases, and null tetrads). This wiki page itself is only intended to introduce a brief overview. More detailed information regarding the commands introduced here can be found on the following wiki pages:
+This wiki page introduces a number of characteristics and features of the GRTensorIII computer algebra package, emphasizing how to define a spacetime, calculate and simplify common tensors and the ability to define new tensor objects. This wiki provides an overview. More detailed information regarding the commands introduced here can be found in the following PDF documents:
 
- wiki page
 * [Input of Spacetimes](https://github.com/akwilson19/WKT2000_aw/wiki/Input-of-Spacetimes)
 * [Calculating Components](https://github.com/akwilson19/WKT2000_aw/wiki/Calculating-Components)
 * [Defining New Tensors](https://github.com/akwilson19/WKT2000_aw/wiki/Defining-New-Tensors)
