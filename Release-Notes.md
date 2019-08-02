@@ -4,7 +4,7 @@
 
 * fix Issue 30 (Maple 2018 not supported)
 * fix Issue 31 (Cannot define or calculate tensors)
-* fix Issue 29 (grmap canot map int to integrate components)
+* fix Issue 29 (grmap cannot map int to integrate components)
 
 ### Previous Version
 
