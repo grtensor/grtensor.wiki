@@ -20,7 +20,7 @@ Definition of the components of a vector is a common operation, and a special fo
 `   grdef(" v{^a} := [m/r, 0, 0, r*sin(theta)]");`.
 This defines the vector v and initializes the components. 
 
-`grdef` also provides more complex operations as described in the [grDef](https://github.com/akwilson19/WKT2000_aw/blob/master/doc_worksheets/grDef.pdf) manual:
+`grdef` also provides more complex operations as described in the [grDef](https://github.com/grtensor/grtensor/blob/master/doc/grDef.pdf) manual:
 1. symmetrization and anti-symmetrization over indices
 2. Use of the Kronecker delta symbol
 3. References to objects in different spacetimes
