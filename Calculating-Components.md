@@ -56,5 +56,5 @@ The first command applies trigonometric simplification to the components of `R(d
 A number of alternate simplification routines exist within `gralter()`, including trigonometric, radical, expansion, and factorization techniques. The command `grmap()` can also be used to apply
 any Maple function to the components of a tensor.
  
-The commands listed in this Section are described in more detail in Booklet C: Calculating tensor components.  
+The commands listed in this Section are described in more detail in the [grdefmanual](https://github.com/grtensor/grtensor/blob/master/doc/grDef.pdf).  
 The calculation of objects in a coordinate basis is described in Booklet E: Bases and tetrads.
