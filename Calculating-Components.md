@@ -57,4 +57,4 @@ A number of alternate simplification routines exist within `gralter()`, includin
 any Maple function to the components of a tensor.
  
 The commands listed in this Section are described in more detail in the [grdef doc](https://github.com/grtensor/grtensor/blob/master/doc/grDef.pdf).  
-The calculation of objects in a coordinate basis is described the [basic doc](https://github.com/grtensor/grtensor/blob/master/doc/grBasis.pdf)
+The calculation of objects in a coordinate basis is described the [basis doc](https://github.com/grtensor/grtensor/blob/master/doc/grBasis.pdf)
