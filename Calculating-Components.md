@@ -39,7 +39,7 @@ Thus, to calculate the covariant Ricci tensor for the predefined Kerr metric, we
 `grcalc ( R(dn,dn) ):`  
 `grdisplay ( R(dn,dn) ):`  
 
-**Image Here**
+![](https://github.com/grtensor/grtensor/blob/master/doc/wiki_images/KerrRicciRaw.PNG)
 
 At this point, since no simplifications of the results have been applied, the components of Ricci
 are not obviously zero as we would expect. The following commands are needed:
@@ -47,7 +47,7 @@ are not obviously zero as we would expect. The following commands are needed:
 `gralter ( R(dn,dn), trig ): ` 
 `grdisplay ( R(dn,dn) ): ` 
 
-**Image here**
+![](https://github.com/grtensor/grtensor/blob/master/doc/wiki_images/KerrRicciZero.PNG)
 
 The first command applies trigonometric simplification to the components of `R(dn,dn)`. Upon using `grdisplay()`, we see that the simplification has indeed reduced the components to zero.  
 
