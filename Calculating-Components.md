@@ -44,7 +44,7 @@ Thus, to calculate the covariant Ricci tensor for the predefined Kerr metric, we
 At this point, since no simplifications of the results have been applied, the components of Ricci
 are not obviously zero as we would expect. The following commands are needed:
 
-`gralter ( R(dn,dn), trig ): ` 
+`gralter ( R(dn,dn), expand, trig, simplify ): ` 
 `grdisplay ( R(dn,dn) ): ` 
 
 ![](https://github.com/grtensor/grtensor/blob/master/doc/wiki_images/KerrRicciZero.PNG)
