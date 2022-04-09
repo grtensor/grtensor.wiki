@@ -17,7 +17,13 @@ GRTensorIII is downloaded as a package in the `lib/` directory of this github pr
 ### 1. In a Maple session change the path to the directory on your system:  
 (each worksheet is considered a separate session, so if this method is used the path must be set for each new worksheet)
 
+For example, on my Mac the Maple library is found in a directory I created: "maple/grtensor/lib" so the assignment would be:
+
 `libname := libname,"/User/peter/maple/grtensor/lib";`  
+
+On my PC the path I use use is different and the assignment is:
+
+
  
 If the library is not found Maple will report the cryptic error message:  
 ![Library not found](https://github.com/grtensor/grtensor/blob/master/ErrorMsg.png)
