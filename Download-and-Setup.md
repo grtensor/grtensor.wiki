@@ -23,8 +23,9 @@ For example, on my Mac the Maple library is found in a directory I created: "map
 
 On my PC the path I use use is different and the assignment is:
 
+`libname := libname,"D:/grtensor/lib";`
 
- 
+
 If the library is not found Maple will report the cryptic error message:  
 ![Library not found](https://github.com/grtensor/grtensor/blob/master/ErrorMsg.png)
 
@@ -50,3 +51,9 @@ And the output will be:
   `grsavedef, grtestinput, makeg, nptetrad, qload]`
 
 GRTensor III is now ready to use.  For details on how to proceed see [Getting Started](https://github.com/grtensor/grtensor/wiki/Getting-Started).
+
+If the output to the with command is:
+`Error, invalid input: with expects its 1st argument, pname, to be of type {`module`, package}, but received grtensor`
+
+then the library directory is not in the library path correctly and you need to fix the libname command above. 
+
