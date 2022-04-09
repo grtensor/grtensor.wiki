@@ -29,6 +29,8 @@ On my PC the path I use use is different and the assignment is:
 ### 2. Place the path, to your directory, in the Maple init file in the home directory on your computer.  
 See [Maple Init File](https://www.maplesoft.com/support/help/maple/view.aspx?path=worksheet/reference/initialization) for more information.
 
+# 3. Load grtensor
+
 GRIII can then be loaded via:
 
 `with(grtensor);`
